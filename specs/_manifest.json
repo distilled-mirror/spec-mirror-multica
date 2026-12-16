@@ -3,6 +3,7 @@
   "entry": "packages/core/api/client.ts",
   "files": [
     "packages/core/api/client.ts",
+    "packages/core/api/errors.ts",
     "packages/core/api/request-observer.ts",
     "packages/core/api/schema.ts",
     "packages/core/api/schemas.ts",
