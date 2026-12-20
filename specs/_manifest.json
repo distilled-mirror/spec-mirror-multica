@@ -24,6 +24,7 @@
     "packages/core/runtimes/commands.ts",
     "packages/core/runtimes/qoder-schema.ts",
     "packages/core/runtimes/schema.ts",
+    "packages/core/time/natural.ts",
     "packages/core/types/account-deletion.ts",
     "packages/core/types/activity.ts",
     "packages/core/types/agent.ts",
