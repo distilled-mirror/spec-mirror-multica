@@ -61,6 +61,7 @@
     "packages/core/types/storage.ts",
     "packages/core/types/subscriber.ts",
     "packages/core/types/telegram.ts",
+    "packages/core/types/two-factor.ts",
     "packages/core/types/vcs.ts",
     "packages/core/types/wecom.ts",
     "packages/core/types/weixin.ts",
