@@ -2,6 +2,7 @@
   "repository": "https://github.com/multica-ai/multica",
   "entry": "packages/core/api/client.ts",
   "files": [
+    "packages/core/analytics/signup-source.ts",
     "packages/core/api/client.ts",
     "packages/core/api/errors.ts",
     "packages/core/api/request-observer.ts",
@@ -56,6 +57,7 @@
     "packages/core/types/project.ts",
     "packages/core/types/property.ts",
     "packages/core/types/quick-action.ts",
+    "packages/core/types/run-verification.ts",
     "packages/core/types/slack.ts",
     "packages/core/types/squad.ts",
     "packages/core/types/storage.ts",
