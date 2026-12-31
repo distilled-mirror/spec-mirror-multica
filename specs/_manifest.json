@@ -34,6 +34,7 @@
     "packages/core/types/attachment.ts",
     "packages/core/types/autopilot.ts",
     "packages/core/types/billing.ts",
+    "packages/core/types/channel-binding.ts",
     "packages/core/types/chat.ts",
     "packages/core/types/comment.ts",
     "packages/core/types/composio.ts",
